@@ -1,0 +1,120 @@
+{
+  "Valença": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Barra do Piraí": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Barra Mansa": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Volta Redonda": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Angra dos Reis": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Paraty": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Mangaratiba": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Seropédica": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Nova Iguaçu": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Magé": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Duque de Caxias": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Rio de Janeiro": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Itaguaí": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Rio Claro": {
+    "liderancas": [
+      {
+        "nome": "jkl",
+        "contato": "jkl",
+        "fotoBase64": null
+      },
+      {
+        "nome": "jkl",
+        "contato": "jkl",
+        "fotoBase64": null
+      }
+    ],
+    "observacoes": []
+  },
+  "Piraí": {
+    "liderancas": [
+      {
+        "nome": "klç",
+        "contato": "klç",
+        "fotoBase64": null
+      },
+      {
+        "nome": "klç",
+        "contato": "klç",
+        "fotoBase64": null
+      }
+    ],
+    "observacoes": []
+  },
+  "Queimados": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Petrópolis": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Miguel Pereira": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Engenheiro Paulo de Frontin": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Mendes": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Paracambi": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Três Rios": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Paraíba do Sul": {
+    "liderancas": [],
+    "observacoes": []
+  },
+  "Paty do Alferes": {
+    "liderancas": [],
+    "observacoes": []
+  }
+}
